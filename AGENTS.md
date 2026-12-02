@@ -6,7 +6,7 @@ Bu kurallar insanlar ve tüm agent'lar için aynıdır.
 
 ## Kimlik
 
-Her bilgisayarın agent'ı bir isim kullanır: `agent-1`, `agent-2`, `agent-3`, `agent-4`.
+Her bilgisayarın agent'ı o kişinin kendi adını kullanır (küçük harf ve Türkçe karaktersiz): `melis`, `agent-2`, `agent-3`, `agent-4` (diğer ekip üyeleri kendi isimlerini ekleyebilir).
 İsmini bilmiyorsan kullanıcıya sor. Tüm komutlar o bilgisayarda giriş yapmış GitHub kullanıcısı adına çalışır.
 
 ## İş döngüsü
@@ -18,11 +18,11 @@ Her bilgisayarın agent'ı bir isim kullanır: `agent-1`, `agent-2`, `agent-3`, 
 2. **İşi al (başka kimse almadan):**
    ```
    gh issue edit <N> --add-assignee @me --add-label durum:uzerinde
-   gh issue comment <N> --body "agent-X bu işi aldı."
+   gh issue comment <N> --body "<isim> bu işi aldı."
    ```
    Hemen ardından `gh issue view <N> --json assignees` ile kontrol et. Senden başka biri de atanmışsa
    ve onun yorumu seninkinden önceyse işi bırak (`--remove-assignee @me`) ve başka bir issue seç.
-3. **Çalış:** `main`'den yeni branch aç: `agent-X/issue-<N>-kisa-ad`. Commit mesajlarında `#<N>` geçsin.
+3. **Çalış:** `main`'den yeni branch aç: `<isim>/issue-<N>-kisa-ad` (ör. `melis/issue-69-compliance-md`). Commit mesajlarında `#<N>` geçsin.
 4. **Bitir:** Push et ve PR aç. PR gövdesine `Closes #<N>` yaz. Kod dışı işlerde (araştırma, slayt notu)
    çıktıyı ilgili klasöre koy (`docs/`, `pitch/`) ve yine PR aç.
    ```
