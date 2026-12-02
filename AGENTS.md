@@ -6,7 +6,7 @@ Bu kurallar insanlar ve tüm agent'lar için aynıdır.
 
 ## Kimlik
 
-Her bilgisayarın agent'ı o kişinin kendi adını kullanır (küçük harf ve Türkçe karaktersiz): `melis`, `agent-2`, `agent-3`, `agent-4` (diğer ekip üyeleri kendi isimlerini ekleyebilir).
+Her bilgisayarın agent'ı o kişinin kendi adını kullanır (küçük harf ve Türkçe karaktersiz): `melis`, `furkan`, `agent-3`, `agent-4` (diğer ekip üyeleri kendi isimlerini ekleyebilir).
 İsmini bilmiyorsan kullanıcıya sor. Tüm komutlar o bilgisayarda giriş yapmış GitHub kullanıcısı adına çalışır.
 
 ## İş döngüsü
