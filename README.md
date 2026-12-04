@@ -11,6 +11,17 @@
 - Uyum (KVKK + EU AI Act) kontrol listesi: [COMPLIANCE_CHECKLIST.md](COMPLIANCE_CHECKLIST.md)
 - Mevzuat rehberi: [docs/KVKK-ve-EU-AI-Act-rehberi.md](docs/KVKK-ve-EU-AI-Act-rehberi.md)
 
+## Klasörler
+
+| Klasör | Sahibi | İçerik |
+|---|---|---|
+| [`backend/`](backend/) | batu | API uçları, istemler, Muse modelleri |
+| [`frontend/`](frontend/) | furkan | Arayüz |
+| [`shared/`](shared/) | batu + furkan | [API sözleşmesi](shared/api-sozlesmesi.md) |
+| [`docs/`](docs/) | herkes | Araştırma ve uyum belgeleri |
+
+Başkasının klasöründe değişiklik yapmadan önce sahibine haber verin.
+
 ## Teslim (Pazar 13:00)
 
 - [ ] Public GitHub reposu
